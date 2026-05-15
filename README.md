@@ -2,7 +2,7 @@
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
-**SkillSwap** is a cutting-edge, MERN-stack platform designed to transform expertise into currency. It connects experts and learners through a verified, secure, and interactive ecosystem where knowledge is swapped, not just taught.
+**SkillSwap** is a cutting-edge platform with a Spring Boot backend and React frontend, designed to transform expertise into currency. It connects experts and learners through a verified, secure, and interactive ecosystem where knowledge is swapped, not just taught.
 
 ---
 
@@ -36,19 +36,17 @@
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: React 19, Tailwind CSS 4, Vite, Framer Motion, Lucide React, Three.js.
-- **Backend**: Node.js, Express.js, MongoDB (Mongoose), Socket.io.
-- **Security**: JWT & Cookie-based auth, Passport.js (Google OAuth), Helmet, Rate Limiting.
+- **Frontend**: React 19, Tailwind CSS 4, Vite, Framer Motion, Lucide React, Three.js, STOMP for WebSockets.
+- **Backend**: Java 17, Spring Boot 4, Spring Data MongoDB, Spring Security, Spring WebSockets.
+- **Security**: JWT Authentication, Spring Security filters, Bcrypt.
 - **Storage**: Cloudinary (Cloud-based persistent storage for images/docs).
-- **Communication**: Nodemailer (Email verification & password reset).
+- **Communication**: JavaMailSender (Email verification & password reset).
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-
-- Node.js (v18+)
 - MongoDB Atlas account or local installation
 - Cloudinary account (for image uploads)
 - Google Cloud Console Project (for OAuth)
@@ -61,12 +59,12 @@
    git clone https://github.com/prem45sagar/SkillSwap.git
    cd SkillSwap
    ```
-2. **Setup Backend:**
-   Create a `.env` file in the `backend` directory based on `.env.example`:
+2. **Setup Environment:**
+   Configure your application properties for the backend.
 
    ```bash
-   cd backend
-   # Fill in your MONGODB_URI, JWT_SECRET, CLOUDINARY, and GOOGLE details
+   # Update application.properties in backend-spring/src/main/resources
+   # Fill in your MongoDB URI, JWT Secret, Cloudinary, and OAuth details
    ```
 3. **Install Dependencies:**
 
